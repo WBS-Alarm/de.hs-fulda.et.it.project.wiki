@@ -2,6 +2,12 @@ Todo:
 - Setup beschreiben
   - PostgreSQL
   - Node
+  - Maven
+  - Git
 - Ressourcen beschreiben
   - Login
   - Benutzer
+- Zuständigkeiten
+  - Tim: Kundenkontakt / Frontend
+  - Achim: Softwarearchitektur / Backend / DB 
+  - Sarah: Docker / Cloudservices
