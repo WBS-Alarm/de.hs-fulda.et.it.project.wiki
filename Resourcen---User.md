@@ -25,7 +25,20 @@ Das Token wird ungültig gemacht und kann nicht mehr verwendet werden für die a
 + **Method**: GET
 + **Content-Type**: `application/hal+json`
 + **Response Status**: 200
-+ **Response Body**: `{"_links":{"self":[{"href":"/users/<username>","templated":false}]},"username":"<username>"}`
++ **Response Body**: 
+```javascript
+{
+  "_links": {
+    "self": [
+      {
+        "href": "/users/<username>",
+        "templated": false
+      }
+    ]
+  },
+  "username": "<username>"
+}
+```
 
 # Einen Benutzer aufrufen
 
@@ -34,8 +47,20 @@ Das Token wird ungültig gemacht und kann nicht mehr verwendet werden für die a
 + **Content-Type**: `application/hal+json`
 + **Response Status**: 200
   - Der Status `404` wird zurückgegeben, wenn der angemeldete Benutzer den gesuchten Benutzer nicht sehen kann oder er nicht vorhanden ist.
-+ **Response Body**: `{"_links":{"self":[{"href":"/users/<username>","templated":false}]},"username":"<username>"}`
-
++ **Response Body**: 
+```javascript
+{
+  "_links": {
+    "self": [
+      {
+        "href": "/users/<username>",
+        "templated": false
+      }
+    ]
+  },
+  "username": "<username>"
+}
+```
 
 # Benutzer erstellen
 
