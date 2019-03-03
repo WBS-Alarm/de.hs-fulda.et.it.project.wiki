@@ -139,7 +139,7 @@ Die URLs werden im folgenden relativ zum Context-Pfad gesetzt.
 + **Method**: PUT
 + **Body**: `{"name": "<traegername>"}`
 + **Response Status**: 200
-  - Der Status `400` wird zurückgegeben, wenn die Daten für den neuen Träger nicht vollständig angegeben wurden.
+  - Der Status `400` wird zurückgegeben, wenn die Daten für den Träger nicht vollständig angegeben wurden.
 + **Response Body**: 
 ```javascript
 {
