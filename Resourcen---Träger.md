@@ -93,6 +93,7 @@ Die URLs werden im folgenden relativ zum Context-Pfad gesetzt.
   "id": 1
 }
 ```
+**Wichtig**: Die Links in der Resource stehen nur zur Verfügung, wenn diese über die Berechtigung des angemeldeten Benutzers verwendet werden können. Sollte zum Beispiel der Link `delete` nicht vorhanden sein, kann der Benutzer diesen Träger nicht löschen.
 
 # Einen Träger anzeigen
 
@@ -132,6 +133,7 @@ Die URLs werden im folgenden relativ zum Context-Pfad gesetzt.
   "id": 1
 }
 ```
+**Wichtig**: Die Links in der Resource stehen nur zur Verfügung, wenn diese über die Berechtigung des angemeldeten Benutzers verwendet werden können. Sollte zum Beispiel der Link `delete` nicht vorhanden sein, kann der Benutzer diesen Träger nicht löschen.
 
 # Einen Träger ändern
 
@@ -173,6 +175,7 @@ Die URLs werden im folgenden relativ zum Context-Pfad gesetzt.
   "id": 1
 }
 ```
+**Wichtig**: Die Links in der Resource stehen nur zur Verfügung, wenn diese über die Berechtigung des angemeldeten Benutzers verwendet werden können. Sollte zum Beispiel der Link `delete` nicht vorhanden sein, kann der Benutzer diesen Träger nicht löschen.
 
 # Einen Träger löschen
 
