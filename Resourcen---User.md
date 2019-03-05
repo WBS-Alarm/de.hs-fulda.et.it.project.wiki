@@ -19,7 +19,7 @@ Um sich bei der Anwendung anzumelden müssen Benutzername und Passwort übermitt
 
 Das Token wird ungültig gemacht und kann nicht mehr verwendet werden für die aktuelle Sitzung.
 
-# Eigenen Benutzer aufrufen
+# Eigenen User aufrufen
 
 + **Resource**: `/users/current`
 + **Method**: GET
@@ -40,13 +40,13 @@ Das Token wird ungültig gemacht und kann nicht mehr verwendet werden für die a
 }
 ```
 
-# Einen Benutzer aufrufen
+# Einen User aufrufen
 
 + **Resource**: `/users/{username}`
 + **Method**: GET
 + **Content-Type**: `application/hal+json`
 + **Response Status**: 200
-  - Der Status `404` wird zurückgegeben, wenn der angemeldete Benutzer den gesuchten Benutzer nicht sehen kann oder er nicht vorhanden ist.
+  - Der Status `404` wird zurückgegeben, wenn der angemeldete User den gesuchten User nicht sehen kann oder er nicht vorhanden ist.
 + **Response Body**: 
 ```javascript
 {
@@ -62,11 +62,11 @@ Das Token wird ungültig gemacht und kann nicht mehr verwendet werden für die a
 }
 ```
 
-# Benutzer erstellen
+# User erstellen
 
-Damit ein Benutzer erstellt werden kann müssen initial der Name und das Passwort angegeben werden. Zudem muss der Benutzer auch einem Träger zugewiesen werden, unter dem er ggf. Kleidung verwalten, umbuchen oder aussondern kann. Weitere Einstellungen, wie die E-Mail Adresse, Berechtigungen oder sonstige Parameter, werden in einer separaten Ressource verwaltet. 
+Damit ein User erstellt werden kann müssen initial der Name und das Passwort angegeben werden. Zudem muss der User auch einem Träger zugewiesen werden, unter dem er ggf. Kleidung verwalten, umbuchen oder aussondern kann. Weitere Einstellungen, wie die E-Mail Adresse, Berechtigungen oder sonstige Parameter, werden in einer separaten Ressource [Benutzer](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resourcen---Benutzer) verwaltet. 
 
-Ein Benutzer kann nicht an einen anderen Träger verwiesen werden.
+Ein User kann nicht an einen anderen Träger verwiesen werden.
 
 + **Resource**: `/users/register/{traegerId}`
 + **Method**: POST
@@ -75,6 +75,6 @@ Ein Benutzer kann nicht an einen anderen Träger verwiesen werden.
 + **Response Status**: 201
   - Der Status `400` wird zurückgegeben, wenn nicht alle erforderlichen Informationen an den Service gesendet 
 wurden.
-  - Der Status `403` wird zurückgegeben, wenn der angemeldete Benutzer keine Benutzer registrieren darf.
+  - Der Status `403` wird zurückgegeben, wenn der angemeldete User keine neuen User registrieren darf.
   - Der Status `404` wird zurückgegeben, wenn der Träger über die ID nicht ermittelt werden konnte.
   - Der Status `409` wird zurückgegeben, wenn der Benutzername bereits vergeben wurde und ein neuer gewählt werden muss.
