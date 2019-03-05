@@ -64,7 +64,11 @@ Das Token wird ungültig gemacht und kann nicht mehr verwendet werden für die a
 
 # Benutzer erstellen
 
-+ **Resource**: `/users/register`
+Damit ein Benutzer erstellt werden kann müssen initial der Name und das Passwort angegeben werden. Zudem muss der Benutzer auch einem Träger zugewiesen werden, unter dem er ggf. Kleidung verwalten, umbuchen oder aussondern kann. Weitere Einstellungen, wie die E-Mail Adresse, Berechtigungen oder sonstige Parameter, werden in einer separaten Ressource verwaltet. 
+
+Ein Benutzer kann nicht an einen anderen Träger verwiesen werden.
+
++ **Resource**: `/users/register/{traegerId}`
 + **Method**: POST
 + **Accept**: `application/json`
 + **Body**: `{"username": "<username>", "password" : "<password>"}`
@@ -72,4 +76,5 @@ Das Token wird ungültig gemacht und kann nicht mehr verwendet werden für die a
   - Der Status `400` wird zurückgegeben, wenn nicht alle erforderlichen Informationen an den Service gesendet 
 wurden.
   - Der Status `403` wird zurückgegeben, wenn der angemeldete Benutzer keine Benutzer registrieren darf.
+  - Der Status `404` wird zurückgegeben, wenn der Träger über die ID nicht ermittelt werden konnte.
   - Der Status `409` wird zurückgegeben, wenn der Benutzername bereits vergeben wurde und ein neuer gewählt werden muss.
