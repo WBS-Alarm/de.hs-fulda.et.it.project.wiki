@@ -53,7 +53,7 @@ Die URLs werden im folgenden relativ zum Context-Pfad gesetzt.
 }
 ```
 
-- 1: Einen Träger hinzufügen
+# Einen Träger hinzufügen
 
 + **Resource**: `/traeger`
 + **Method**: POST
@@ -139,7 +139,7 @@ Die URLs werden im folgenden relativ zum Context-Pfad gesetzt.
   "id": 1
 }
 ```
-# Liste von [Benutzer](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resourcen---Benutzer) 
+Zu #1: Liste von [Benutzer](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resourcen---Benutzer) 
 
 **Wichtig**: Die Links in der Resource stehen nur zur Verfügung, wenn diese über die Berechtigung des angemeldeten Benutzers verwendet werden können. Sollte zum Beispiel der Link `delete` nicht vorhanden sein, kann der Benutzer diesen Träger nicht löschen.
 
