@@ -89,6 +89,9 @@ Die URLs werden im folgenden relativ zum Context-Pfad gesetzt.
       }
     ]
   },
+  "_embedded": {
+    "benutzer": []
+  },
   "name": "Feuerwehr",
   "id": 1
 }
@@ -129,10 +132,15 @@ Die URLs werden im folgenden relativ zum Context-Pfad gesetzt.
       }
     ]
   },
+  "_embedded": {
+    "benutzer": [] /* #1 */
+  },
   "name": "Feuerwehr",
   "id": 1
 }
 ```
+# Liste von [Benutzer](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resourcen---Benutzer) 
+
 **Wichtig**: Die Links in der Resource stehen nur zur Verfügung, wenn diese über die Berechtigung des angemeldeten Benutzers verwendet werden können. Sollte zum Beispiel der Link `delete` nicht vorhanden sein, kann der Benutzer diesen Träger nicht löschen.
 
 # Einen Träger ändern
