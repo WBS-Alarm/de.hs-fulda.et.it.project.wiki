@@ -53,7 +53,7 @@ Die URLs werden im folgenden relativ zum Context-Pfad gesetzt.
 }
 ```
 
-# Einen Träger hinzufügen
+- 1: Einen Träger hinzufügen
 
 + **Resource**: `/traeger`
 + **Method**: POST
