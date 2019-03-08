@@ -90,7 +90,7 @@ Die URLs werden im folgenden relativ zum Context-Pfad gesetzt.
     ]
   },
   "_embedded": {
-"zielorte": [
+    "zielorte": [
       {
         "_links": {
           "add": [
@@ -101,25 +101,25 @@ Die URLs werden im folgenden relativ zum Context-Pfad gesetzt.
           ],
           "update": [
             {
-              "href": "/zielort/",
+              "href": "/zielort/9",
               "templated": false
             }
           ],
           "self": [
             {
-              "href": "/zielort/",
+              "href": "/zielort/9",
               "templated": false
             }
           ],
           "delete": [
             {
-              "href": "/zielort/",
+              "href": "/zielort/9",
               "templated": false
             }
           ]
         },
         "name": "Wäscherei",
-        "id": null
+        "id": 9
       },
       {
         "_links": {
@@ -131,25 +131,25 @@ Die URLs werden im folgenden relativ zum Context-Pfad gesetzt.
           ],
           "update": [
             {
-              "href": "/zielort/",
+              "href": "/zielort/10",
               "templated": false
             }
           ],
           "self": [
             {
-              "href": "/zielort/",
+              "href": "/zielort/10",
               "templated": false
             }
           ],
           "delete": [
             {
-              "href": "/zielort/",
+              "href": "/zielort/10",
               "templated": false
             }
           ]
         },
         "name": "Wareneingang",
-        "id": null
+        "id": 10
       },
       {
         "_links": {
@@ -161,25 +161,25 @@ Die URLs werden im folgenden relativ zum Context-Pfad gesetzt.
           ],
           "update": [
             {
-              "href": "/zielort/",
+              "href": "/zielort/11",
               "templated": false
             }
           ],
           "self": [
             {
-              "href": "/zielort/",
+              "href": "/zielort/11",
               "templated": false
             }
           ],
           "delete": [
             {
-              "href": "/zielort/",
+              "href": "/zielort/11",
               "templated": false
             }
           ]
         },
         "name": "Lager",
-        "id": null
+        "id": 11
       },
       {
         "_links": {
@@ -191,26 +191,27 @@ Die URLs werden im folgenden relativ zum Context-Pfad gesetzt.
           ],
           "update": [
             {
-              "href": "/zielort/",
+              "href": "/zielort/12",
               "templated": false
             }
           ],
           "self": [
             {
-              "href": "/zielort/",
+              "href": "/zielort/12",
               "templated": false
             }
           ],
           "delete": [
             {
-              "href": "/zielort/",
+              "href": "/zielort/12",
               "templated": false
             }
           ]
         },
         "name": "Aussonderung",
-        "id": null
+        "id": 12
       }
+    ],
     "benutzer": []
   },
   "name": "Feuerwehr",
