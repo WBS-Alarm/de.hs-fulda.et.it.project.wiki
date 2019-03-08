@@ -90,6 +90,127 @@ Die URLs werden im folgenden relativ zum Context-Pfad gesetzt.
     ]
   },
   "_embedded": {
+"zielorte": [
+      {
+        "_links": {
+          "add": [
+            {
+              "href": "/traeger/{traegerId}/zielorte",
+              "templated": true
+            }
+          ],
+          "update": [
+            {
+              "href": "/zielort/",
+              "templated": false
+            }
+          ],
+          "self": [
+            {
+              "href": "/zielort/",
+              "templated": false
+            }
+          ],
+          "delete": [
+            {
+              "href": "/zielort/",
+              "templated": false
+            }
+          ]
+        },
+        "name": "Wäscherei",
+        "id": null
+      },
+      {
+        "_links": {
+          "add": [
+            {
+              "href": "/traeger/{traegerId}/zielorte",
+              "templated": true
+            }
+          ],
+          "update": [
+            {
+              "href": "/zielort/",
+              "templated": false
+            }
+          ],
+          "self": [
+            {
+              "href": "/zielort/",
+              "templated": false
+            }
+          ],
+          "delete": [
+            {
+              "href": "/zielort/",
+              "templated": false
+            }
+          ]
+        },
+        "name": "Wareneingang",
+        "id": null
+      },
+      {
+        "_links": {
+          "add": [
+            {
+              "href": "/traeger/{traegerId}/zielorte",
+              "templated": true
+            }
+          ],
+          "update": [
+            {
+              "href": "/zielort/",
+              "templated": false
+            }
+          ],
+          "self": [
+            {
+              "href": "/zielort/",
+              "templated": false
+            }
+          ],
+          "delete": [
+            {
+              "href": "/zielort/",
+              "templated": false
+            }
+          ]
+        },
+        "name": "Lager",
+        "id": null
+      },
+      {
+        "_links": {
+          "add": [
+            {
+              "href": "/traeger/{traegerId}/zielorte",
+              "templated": true
+            }
+          ],
+          "update": [
+            {
+              "href": "/zielort/",
+              "templated": false
+            }
+          ],
+          "self": [
+            {
+              "href": "/zielort/",
+              "templated": false
+            }
+          ],
+          "delete": [
+            {
+              "href": "/zielort/",
+              "templated": false
+            }
+          ]
+        },
+        "name": "Aussonderung",
+        "id": null
+      }
     "benutzer": []
   },
   "name": "Feuerwehr",
@@ -97,6 +218,8 @@ Die URLs werden im folgenden relativ zum Context-Pfad gesetzt.
 }
 ```
 **Wichtig**: Die Links in der Resource stehen nur zur Verfügung, wenn diese über die Berechtigung des angemeldeten Benutzers verwendet werden können. Sollte zum Beispiel der Link `delete` nicht vorhanden sein, kann der Benutzer diesen Träger nicht löschen.
+
+Zusätzlich werden bei der Anlage eines Träger vier Zielorte für den Kleidungstransfer angelegt: _Wäscherei_, _Wareneingang_, _Lager_ und Aussonderung_ (für weitere Zielorte s. [Zielorte](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resourcen---Zielorte)).
 
 # Einen Träger anzeigen
 
@@ -133,6 +256,7 @@ Die URLs werden im folgenden relativ zum Context-Pfad gesetzt.
     ]
   },
   "_embedded": {
+    "zielorte": [ /* ... */ ],
     "benutzer": [] /* #1 */
   },
   "name": "Feuerwehr",
