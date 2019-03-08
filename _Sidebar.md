@@ -1,0 +1,7 @@
+- [Home](https://github.com/argh87/de.hs-fulda.et.it.project/wiki)
+- [Setup und Software](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Setup-und-Software)
+- Resourcen
+  - [User](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resourcen---User)
+  - [Träger](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resourcen---Träger)
+  - [Benutzer](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resourcen---Benutzer)
+  - [Zielorte](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resourcen---Zielorte)
