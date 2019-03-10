@@ -72,7 +72,7 @@
 + **Resource**: `/traeger/{id}`
 + **Method**: GET
 + **Response Status**: 200
-+ **Response Body**: s. [Traeger](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resourcen---Träger)
++ **Response Body**: s. [Traeger](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Träger)
 Die Benutzer werden als Embedded-Resources aufgelistet. Dabei handelt es sich um die aktiven (nicht gelöschten) Benutzer.
 
 # Benutzer bearbeiten
