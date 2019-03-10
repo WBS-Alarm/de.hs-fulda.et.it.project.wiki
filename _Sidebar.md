@@ -8,5 +8,5 @@
   - [Benutzer](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Benutzer)
   - [Zielorte](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Zielorte)
   - [Kategorie](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Kategorie)
-  - [Größe](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Groesse)
+  - [Größe](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Größe)
   - [Bestände](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Bestände)
