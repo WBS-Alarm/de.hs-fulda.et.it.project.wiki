@@ -64,7 +64,7 @@ Das Token wird ungültig gemacht und kann nicht mehr verwendet werden für die a
 
 # User erstellen
 
-Damit ein User erstellt werden kann müssen initial der Name und das Passwort angegeben werden. Zudem muss der User auch einem Träger zugewiesen werden, unter dem er ggf. Kleidung verwalten, umbuchen oder aussondern kann. Weitere Einstellungen, wie die E-Mail Adresse, Berechtigungen oder sonstige Parameter, werden in einer separaten Ressource [Benutzer](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resourcen---Benutzer) verwaltet. 
+Damit ein User erstellt werden kann müssen initial der Name und das Passwort angegeben werden. Zudem muss der User auch einem Träger zugewiesen werden, unter dem er ggf. Kleidung verwalten, umbuchen oder aussondern kann. Weitere Einstellungen, wie die E-Mail Adresse, Berechtigungen oder sonstige Parameter, werden in einer separaten Ressource [Benutzer](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Benutzer) verwaltet. 
 
 Ein User kann nicht an einen anderen Träger verwiesen werden.
 
