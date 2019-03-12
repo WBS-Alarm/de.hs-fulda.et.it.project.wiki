@@ -1,4 +1,4 @@
-Über die folgende Resource können Berechtigungen für WBS vergeben werden. Die Beschreibung der Resource über verfügbaren Authories befindet sich auf der entsprechenden (Wiki-Seite)[https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Authrority].
+Über die folgende Resource können Berechtigungen für WBS vergeben werden. Die Beschreibung der Resource über verfügbaren Authories befindet sich auf der entsprechenden [Wiki-Seite](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Authrority).
 
 # Authority an einem User vergeben
 
