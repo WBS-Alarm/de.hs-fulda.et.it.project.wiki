@@ -36,9 +36,21 @@ Das Token wird ungültig gemacht und kann nicht mehr verwendet werden für die a
       }
     ]
   },
+  "authorities": [
+    {
+      "authority": "TRAEGER_MANAGER"
+    },
+    {
+      "authority": "ADMIN"
+    },
+    {
+      "authority": "READ_ALL"
+    }
+  ],
   "username": "<username>"
 }
 ```
+Über die `authorities` kann geprüft werden, welche Elemente im Frontend erlaubt sind und welche nicht.
 
 # Einen User aufrufen
 
