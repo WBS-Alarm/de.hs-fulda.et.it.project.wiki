@@ -52,28 +52,6 @@ Das Token wird ungültig gemacht und kann nicht mehr verwendet werden für die a
 ```
 Über die `authorities` kann geprüft werden, welche Elemente im Frontend erlaubt sind und welche nicht.
 
-# Einen User aufrufen
-
-+ **Resource**: `/users/{username}`
-+ **Method**: GET
-+ **Content-Type**: `application/hal+json`
-+ **Response Status**: 200
-  - Der Status `404` wird zurückgegeben, wenn der angemeldete User den gesuchten User nicht sehen kann oder er nicht vorhanden ist.
-+ **Response Body**: 
-```javascript
-{
-  "_links": {
-    "self": [
-      {
-        "href": "/users/<username>",
-        "templated": false
-      }
-    ]
-  },
-  "username": "<username>"
-}
-```
-
 # User erstellen
 
 Damit ein User erstellt werden kann müssen initial der Name und das Passwort angegeben werden. Zudem muss der User auch einem Träger zugewiesen werden, unter dem er ggf. Kleidung verwalten, umbuchen oder aussondern kann. Weitere Einstellungen, wie die E-Mail Adresse, Berechtigungen oder sonstige Parameter, werden in einer separaten Ressource [Benutzer](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Benutzer) verwaltet. 
