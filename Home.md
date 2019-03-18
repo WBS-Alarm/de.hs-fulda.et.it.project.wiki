@@ -1,8 +1,8 @@
 Todo:
 - Setup beschreiben
-  - PostgreSQL
+  - PostgreSQL (10.7)
   - Node
-  - Maven
+  - Maven (3.6)
   - Git
 - Zuständigkeiten
   - Tim: Kundenkontakt / Frontend
