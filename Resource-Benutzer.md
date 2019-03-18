@@ -1,6 +1,6 @@
 # Benutzer aufrufen
 
-+ **Resource**: `/benutzer/{id}`
++ **Resource**: `/wbs/benutzer/{id}`
 + **Method**: GET
 + **Response Status**: 200
 + **Response Body**: 
@@ -9,19 +9,19 @@
   "_links": {
     "update": [
       {
-        "href": "/benutzer/2",
+        "href": "/wbs/benutzer/2",
         "templated": false
       }
     ],
     "self": [
       {
-        "href": "/benutzer/2",
+        "href": "/wbs/benutzer/2",
         "templated": false
       }
     ],
     "delete": [
       {
-        "href": "/benutzer/2",
+        "href": "/wbs/benutzer/2",
         "templated": false
       }
     ]
@@ -32,25 +32,25 @@
         "_links": {
           "add": [
             {
-              "href": "/traeger",
+              "href": "/wbs/traeger",
               "templated": false
             }
           ],
           "update": [
             {
-              "href": "/traeger/1",
+              "href": "/wbs/traeger/1",
               "templated": false
             }
           ],
           "self": [
             {
-              "href": "/traeger/1",
+              "href": "/wbs/traeger/1",
               "templated": false
             }
           ],
           "delete": [
             {
-              "href": "/traeger/1",
+              "href": "/wbs/traeger/1",
               "templated": false
             }
           ]
@@ -69,7 +69,7 @@
 
 # Benutzer zu einem Träger auflisten
 
-+ **Resource**: `/traeger/{id}`
++ **Resource**: `/wbs/traeger/{id}`
 + **Method**: GET
 + **Response Status**: 200
 + **Response Body**: s. [Traeger](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Träger)
@@ -77,7 +77,7 @@ Die Benutzer werden als Embedded-Resources aufgelistet. Dabei handelt es sich um
 
 # Benutzer bearbeiten
 
-+ **Resource**: `/benutzer/{id}`
++ **Resource**: `/wbs/benutzer/{id}`
 + **Method**: PUT
 + **Body**: `{"mail": "<mail>", "einkaeufer" : true|false }`
 + **Response Status**: 200
@@ -86,7 +86,7 @@ Die Benutzer werden als Embedded-Resources aufgelistet. Dabei handelt es sich um
 
 # Benutzer inaktiv setzen
 
-+ **Resource**: `/benutzer/{id}`
++ **Resource**: `/wbs/benutzer/{id}`
 + **Method**: DELETE
 + **Response Status**: 200
   - Der Status `404` wird zurückgegeben, wenn der Benutzer für den User nicht sichtbar ist, oder nicht existiert.
