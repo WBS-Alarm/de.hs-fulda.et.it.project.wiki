@@ -2,7 +2,7 @@
 
 # Authority an einem User vergeben
 
-+ **Resource**: `/authority/{authorityId}/grant/{benutzerId}`
++ **Resource**: `/wbs/authority/{authorityId}/grant/{benutzerId}`
 + **Method**: POST
 + **Response Status**: 201
   - Der Status `403` wird zurückgegeben, wenn der angemeldete User keine Authorities an User vergeben darf.
@@ -11,7 +11,7 @@
 
 # Authority einem User entziehen
 
-+ **Resource**: `/authority/{authorityId}/grant/{benutzerId}`
++ **Resource**: `/wbs/authority/{authorityId}/grant/{benutzerId}`
 + **Method**: DELETE
 + **Response Status**: 200
   - Der Status `404` wird zurückgegeben, wenn die vergebene Authority nicht existiert.
