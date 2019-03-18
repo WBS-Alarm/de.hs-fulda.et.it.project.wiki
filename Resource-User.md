@@ -2,7 +2,7 @@ Die URLs werden im folgenden relativ zum Context-Pfad gesetzt.
 
 # Login
 
-+ **Resource**: `/public/users/login`
++ **Resource**: `/wbs/public/users/login`
 + **Method**: POST
 + **Accept**: `application/json`
 + **Body**: `{"username": "<username>", "password" : "<password>"}`
@@ -13,7 +13,7 @@ Um sich bei der Anwendung anzumelden müssen Benutzername und Passwort übermitt
 
 ## Logout
 
-+ **Resource**: `/users/logout`
++ **Resource**: `/wbs/users/logout`
 + **Method**: GET
 + **Response Status**: 200
 
@@ -21,7 +21,7 @@ Das Token wird ungültig gemacht und kann nicht mehr verwendet werden für die a
 
 # Eigenen User aufrufen
 
-+ **Resource**: `/users/current`
++ **Resource**: `/wbs/users/current`
 + **Method**: GET
 + **Content-Type**: `application/hal+json`
 + **Response Status**: 200
@@ -58,7 +58,7 @@ Damit ein User erstellt werden kann müssen initial der Name und das Passwort an
 
 Ein User kann nicht an einen anderen Träger verwiesen werden.
 
-+ **Resource**: `/users/register/{traegerId}`
++ **Resource**: `/wbs/users/register/{traegerId}`
 + **Method**: POST
 + **Accept**: `application/json`
 + **Body**: `{"username": "<username>", "password" : "<password>"}`
