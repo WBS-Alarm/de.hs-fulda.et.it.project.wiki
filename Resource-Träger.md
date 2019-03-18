@@ -2,7 +2,7 @@ Die URLs werden im folgenden relativ zum Context-Pfad gesetzt.
 
 # Alle Träger anzeigen
 
-+ **Resource**: `/traeger`
++ **Resource**: `/wbs/traeger`
 + **Method**: GET
 + **Response Status**: 200
 + **Response Body**: 
@@ -11,7 +11,7 @@ Die URLs werden im folgenden relativ zum Context-Pfad gesetzt.
   "_links": {
     "self": [
       {
-        "href": "/traeger",
+        "href": "/wbs/traeger",
         "templated": false
       }
     ]
@@ -22,25 +22,25 @@ Die URLs werden im folgenden relativ zum Context-Pfad gesetzt.
         "_links": {
           "add": [
             {
-              "href": "/traeger",
+              "href": "/wbs/traeger",
               "templated": false
             }
           ],
           "update": [
             {
-              "href": "/traeger/1",
+              "href": "/wbs/traeger/1",
               "templated": false
             }
           ],
           "self": [
             {
-              "href": "/traeger/1",
+              "href": "/wbs/traeger/1",
               "templated": false
             }
           ],
           "delete": [
             {
-              "href": "/traeger/1",
+              "href": "/wbs/traeger/1",
               "templated": false
             }
           ]
@@ -55,7 +55,7 @@ Die URLs werden im folgenden relativ zum Context-Pfad gesetzt.
 
 # Einen Träger hinzufügen
 
-+ **Resource**: `/traeger`
++ **Resource**: `/wbs/traeger`
 + **Method**: POST
 + **Body**: `{"name": "<traegername>"}`
 + **Response Status**: 201
@@ -66,25 +66,25 @@ Die URLs werden im folgenden relativ zum Context-Pfad gesetzt.
   "_links": {
     "add": [
       {
-        "href": "/traeger",
+        "href": "/wbs/traeger",
         "templated": false
       }
     ],
     "update": [
       {
-        "href": "/traeger/1",
+        "href": "/wbs/traeger/1",
         "templated": false
       }
     ],
     "self": [
       {
-        "href": "/traeger/1",
+        "href": "/wbs/traeger/1",
         "templated": false
       }
     ],
     "delete": [
       {
-        "href": "/traeger/1",
+        "href": "/wbs/traeger/1",
         "templated": false
       }
     ]
@@ -95,25 +95,25 @@ Die URLs werden im folgenden relativ zum Context-Pfad gesetzt.
         "_links": {
           "add": [
             {
-              "href": "/traeger/{traegerId}/zielorte",
+              "href": "/wbs/traeger/{traegerId}/zielorte",
               "templated": true
             }
           ],
           "update": [
             {
-              "href": "/zielort/9",
+              "href": "/wbs/zielort/9",
               "templated": false
             }
           ],
           "self": [
             {
-              "href": "/zielort/9",
+              "href": "/wbs/zielort/9",
               "templated": false
             }
           ],
           "delete": [
             {
-              "href": "/zielort/9",
+              "href": "/wbs/zielort/9",
               "templated": false
             }
           ]
@@ -125,25 +125,25 @@ Die URLs werden im folgenden relativ zum Context-Pfad gesetzt.
         "_links": {
           "add": [
             {
-              "href": "/traeger/{traegerId}/zielorte",
+              "href": "/wbs/traeger/{traegerId}/zielorte",
               "templated": true
             }
           ],
           "update": [
             {
-              "href": "/zielort/10",
+              "href": "/wbs/zielort/10",
               "templated": false
             }
           ],
           "self": [
             {
-              "href": "/zielort/10",
+              "href": "/wbs/zielort/10",
               "templated": false
             }
           ],
           "delete": [
             {
-              "href": "/zielort/10",
+              "href": "/wbs/zielort/10",
               "templated": false
             }
           ]
@@ -155,25 +155,25 @@ Die URLs werden im folgenden relativ zum Context-Pfad gesetzt.
         "_links": {
           "add": [
             {
-              "href": "/traeger/{traegerId}/zielorte",
+              "href": "/wbs/traeger/{traegerId}/zielorte",
               "templated": true
             }
           ],
           "update": [
             {
-              "href": "/zielort/11",
+              "href": "/wbs/zielort/11",
               "templated": false
             }
           ],
           "self": [
             {
-              "href": "/zielort/11",
+              "href": "/wbs/zielort/11",
               "templated": false
             }
           ],
           "delete": [
             {
-              "href": "/zielort/11",
+              "href": "/wbs/zielort/11",
               "templated": false
             }
           ]
@@ -185,25 +185,25 @@ Die URLs werden im folgenden relativ zum Context-Pfad gesetzt.
         "_links": {
           "add": [
             {
-              "href": "/traeger/{traegerId}/zielorte",
+              "href": "/wbs/traeger/{traegerId}/zielorte",
               "templated": true
             }
           ],
           "update": [
             {
-              "href": "/zielort/12",
+              "href": "/wbs/zielort/12",
               "templated": false
             }
           ],
           "self": [
             {
-              "href": "/zielort/12",
+              "href": "/wbs/zielort/12",
               "templated": false
             }
           ],
           "delete": [
             {
-              "href": "/zielort/12",
+              "href": "/wbs/zielort/12",
               "templated": false
             }
           ]
@@ -212,7 +212,8 @@ Die URLs werden im folgenden relativ zum Context-Pfad gesetzt.
         "id": 12
       }
     ],
-    "benutzer": []
+    "benutzer": [],
+    "kategorien": []
   },
   "name": "Feuerwehr",
   "id": 1
@@ -224,7 +225,7 @@ Zusätzlich werden bei der Anlage eines Träger vier Zielorte für den Kleidungs
 
 # Einen Träger anzeigen
 
-+ **Resource**: `/traeger/{id}`
++ **Resource**: `/wbs/traeger/{id}`
 + **Method**: GET
 + **Response Status**: 200
 + **Response Body**: 
@@ -233,31 +234,32 @@ Zusätzlich werden bei der Anlage eines Träger vier Zielorte für den Kleidungs
   "_links": {
     "add": [
       {
-        "href": "/traeger",
+        "href": "/wbs/traeger",
         "templated": false
       }
     ],
     "update": [
       {
-        "href": "/traeger/1",
+        "href": "/wbs/traeger/1",
         "templated": false
       }
     ],
     "self": [
       {
-        "href": "/traeger/1",
+        "href": "/wbs/traeger/1",
         "templated": false
       }
     ],
     "delete": [
       {
-        "href": "/traeger/1",
+        "href": "/wbs/traeger/1",
         "templated": false
       }
     ]
   },
   "_embedded": {
     "zielorte": [ /* ... */ ],
+    "kategorien": [ /* ... */ ],
     "benutzer": [] /* #1 */
   },
   "name": "Feuerwehr",
@@ -270,7 +272,7 @@ Zu #1: Liste von [Benutzer](https://github.com/argh87/de.hs-fulda.et.it.project/
 
 # Einen Träger ändern
 
-+ **Resource**: `/traeger/{id}`
++ **Resource**: `/wbs/traeger/{id}`
 + **Method**: PUT
 + **Body**: `{"name": "<traegername>"}`
 + **Response Status**: 200
@@ -281,25 +283,25 @@ Zu #1: Liste von [Benutzer](https://github.com/argh87/de.hs-fulda.et.it.project/
   "_links": {
     "add": [
       {
-        "href": "/traeger",
+        "href": "/wbs/traeger",
         "templated": false
       }
     ],
     "update": [
       {
-        "href": "/traeger/1",
+        "href": "/wbs/traeger/1",
         "templated": false
       }
     ],
     "self": [
       {
-        "href": "/traeger/1",
+        "href": "/wbs/traeger/1",
         "templated": false
       }
     ],
     "delete": [
       {
-        "href": "/traeger/1",
+        "href": "/wbs/traeger/1",
         "templated": false
       }
     ]
@@ -312,6 +314,6 @@ Zu #1: Liste von [Benutzer](https://github.com/argh87/de.hs-fulda.et.it.project/
 
 # Einen Träger löschen
 
-+ **Resource**: `/traeger/{id}`
++ **Resource**: `/wbs/traeger/{id}`
 + **Method**: DELETE
 + **Response Status**: 200
