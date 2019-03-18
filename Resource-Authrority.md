@@ -1,6 +1,6 @@
 # Alle Authorities anzeigen
 
-+ **Resource**: `/authorities`
++ **Resource**: `/wbs/authorities`
 + **Method**: GET
 + **Response Status**: 200
 + **Response Body**: 
