@@ -7,7 +7,6 @@ Todo:
 - Zuständigkeiten
   - Tim: Kundenkontakt / Frontend
   - Achim: Softwarearchitektur / Backend / DB 
-  - Sarah: Docker / Cloudservices
 
 # Ressourcen
  
