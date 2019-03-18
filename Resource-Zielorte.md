@@ -1,6 +1,6 @@
 # Zielort anzeigen
 
-+ **Resource**: `/zielort/{zielortId}`
++ **Resource**: `/wbs/zielort/{zielortId}`
 + **Method**: GET
 + **Response Status**: 200
 + **Response Body**: 
@@ -9,25 +9,25 @@
   "_links": {
     "add": [
       {
-        "href": "/traeger/1/zielorte",
+        "href": "/wbs/traeger/1/zielorte",
         "templated": false
       }
     ],
     "update": [
       {
-        "href": "/zielort/2",
+        "href": "/wbs/zielort/2",
         "templated": false
       }
     ],
     "self": [
       {
-        "href": "/zielort/2",
+        "href": "/wbs/zielort/2",
         "templated": false
       }
     ],
     "delete": [
       {
-        "href": "/zielort/2",
+        "href": "/wbs/zielort/2",
         "templated": false
       }
     ]
@@ -38,25 +38,25 @@
         "_links": {
           "add": [
             {
-              "href": "/traeger",
+              "href": "/wbs/traeger",
               "templated": false
             }
           ],
           "update": [
             {
-              "href": "/traeger/1",
+              "href": "/wbs/traeger/1",
               "templated": false
             }
           ],
           "self": [
             {
-              "href": "/traeger/1",
+              "href": "/wbs/traeger/1",
               "templated": false
             }
           ],
           "delete": [
             {
-              "href": "/traeger/1",
+              "href": "/wbs/traeger/1",
               "templated": false
             }
           ]
@@ -73,7 +73,7 @@
 
 # Zielorte zu Träger anzeigen
 
-+ **Resource**: `/traeger/{traegerId}/zielorte`
++ **Resource**: `/wbs/traeger/{traegerId}/zielorte`
 + **Method**: GET
 + **Response Status**: 200
 + **Response Body**: 
@@ -82,7 +82,7 @@
   "_links": {
     "self": [
       {
-        "href": "/traeger/1/zielorte",
+        "href": "/wbs/traeger/1/zielorte",
         "templated": false
       }
     ]
@@ -93,25 +93,25 @@
         "_links": {
           "add": [
             {
-              "href": "/traeger/1/zielorte",
+              "href": "/wbs/traeger/1/zielorte",
               "templated": false
             }
           ],
           "update": [
             {
-              "href": "/zielort/1",
+              "href": "/wbs/zielort/1",
               "templated": false
             }
           ],
           "self": [
             {
-              "href": "/zielort/1",
+              "href": "/wbs/zielort/1",
               "templated": false
             }
           ],
           "delete": [
             {
-              "href": "/zielort/1",
+              "href": "/wbs/zielort/1",
               "templated": false
             }
           ]
@@ -123,25 +123,25 @@
         "_links": {
           "add": [
             {
-              "href": "/traeger/1/zielorte",
+              "href": "/wbs/traeger/1/zielorte",
               "templated": false
             }
           ],
           "update": [
             {
-              "href": "/zielort/2",
+              "href": "/wbs/zielort/2",
               "templated": false
             }
           ],
           "self": [
             {
-              "href": "/zielort/2",
+              "href": "/wbs/zielort/2",
               "templated": false
             }
           ],
           "delete": [
             {
-              "href": "/zielort/2",
+              "href": "/wbs/zielort/2",
               "templated": false
             }
           ]
@@ -153,25 +153,25 @@
         "_links": {
           "add": [
             {
-              "href": "/traeger/1/zielorte",
+              "href": "/wbs/traeger/1/zielorte",
               "templated": false
             }
           ],
           "update": [
             {
-              "href": "/zielort/3",
+              "href": "/wbs/zielort/3",
               "templated": false
             }
           ],
           "self": [
             {
-              "href": "/zielort/3",
+              "href": "/wbs/zielort/3",
               "templated": false
             }
           ],
           "delete": [
             {
-              "href": "/zielort/3",
+              "href": "/wbs/zielort/3",
               "templated": false
             }
           ]
@@ -183,25 +183,25 @@
         "_links": {
           "add": [
             {
-              "href": "/traeger/1/zielorte",
+              "href": "/wbs/traeger/1/zielorte",
               "templated": false
             }
           ],
           "update": [
             {
-              "href": "/zielort/4",
+              "href": "/wbs/zielort/4",
               "templated": false
             }
           ],
           "self": [
             {
-              "href": "/zielort/4",
+              "href": "/wbs/zielort/4",
               "templated": false
             }
           ],
           "delete": [
             {
-              "href": "/zielort/4",
+              "href": "/wbs/zielort/4",
               "templated": false
             }
           ]
@@ -216,7 +216,7 @@
 
 # Zielorte zu Träger erstellen
 
-+ **Resource**: `/traeger/{traegerId}/zielorte`
++ **Resource**: `/wbs/traeger/{traegerId}/zielorte`
 + **Method**: POST
 + **Body**: `{"name": "<zielortname>"}`
 + **Response Status**: 201
@@ -225,7 +225,7 @@
 
 # Zielorte bearbeiten
 
-+ **Resource**: `/zielort/{zielortId}`
++ **Resource**: `/wbs/zielort/{zielortId}`
 + **Method**: PUT
 + **Body**: `{"name": "<zielortname>"}`
 + **Response Status**: 200
@@ -234,6 +234,6 @@
 
 # Zielorte deaktivieren
 
-+ **Resource**: `/zielort/{zielortId}`
++ **Resource**: `/wbs/zielort/{zielortId}`
 + **Method**: DELETE
 + **Response Status**: 200
