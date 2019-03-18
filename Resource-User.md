@@ -31,7 +31,7 @@ Das Token wird ungültig gemacht und kann nicht mehr verwendet werden für die a
   "_links": {
     "self": [
       {
-        "href": "/users/<username>",
+        "href": "/wbs/users/<username>",
         "templated": false
       }
     ]
