@@ -9,7 +9,7 @@
   "_links": {
     "self": [
       {
-        "href": "/authorities",
+        "href": "/wbs/authorities",
         "templated": false
       }
     ]
@@ -20,7 +20,7 @@
         "_links": {
           "grant": [
             {
-              "href": "/authority/2/grant/{benutzerId}",
+              "href": "/wbs/authority/2/grant/{benutzerId}",
               "templated": true
             }
           ]
@@ -33,7 +33,7 @@
         "_links": {
           "grant": [
             {
-              "href": "/authority/3/grant/{benutzerId}",
+              "href": "/wbs/authority/3/grant/{benutzerId}",
               "templated": true
             }
           ]
@@ -46,7 +46,7 @@
         "_links": {
           "grant": [
             {
-              "href": "/authority/4/grant/{benutzerId}",
+              "href": "/wbs/authority/4/grant/{benutzerId}",
               "templated": true
             }
           ]
@@ -59,7 +59,7 @@
         "_links": {
           "grant": [
             {
-              "href": "/authority/5/grant/{benutzerId}",
+              "href": "/wbs/authority/5/grant/{benutzerId}",
               "templated": true
             }
           ]
