@@ -4,6 +4,7 @@ Todo:
   - Node
   - Maven (3.6)
   - Git
+  - [NGINX (1.15.9)](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/NGINX-Konfiguration)
 - Zuständigkeiten
   - Tim: Kundenkontakt / Frontend
   - Achim: Softwarearchitektur / Backend / DB 
