@@ -220,7 +220,7 @@
 + **Method**: POST
 + **Body**: `{"name": "<kategoriename>"}`
 + **Response Status**: 201
-  - Der Status `400` wird zurückgegeben, wenn die Daten für den neuen Träger nicht vollständig angegeben wurden.
+  - Der Status `400` wird zurückgegeben, wenn die Daten für die neue Kategorie nicht vollständig angegeben wurden.
 + **Response Body**: _s. Kategorie erstellen_
 
 # Kategorien bearbeiten
@@ -229,7 +229,7 @@
 + **Method**: PUT
 + **Body**: `{"name": "<kategoriename>"}`
 + **Response Status**: 200
-  - Der Status `400` wird zurückgegeben, wenn die Daten für den neuen Träger nicht vollständig angegeben wurden.
+  - Der Status `400` wird zurückgegeben, wenn die Daten für die neue Kategorie nicht vollständig angegeben wurden.
 + **Response Body**: _s. Kategorie erstellen_
 
 # Kategorien deaktivieren
