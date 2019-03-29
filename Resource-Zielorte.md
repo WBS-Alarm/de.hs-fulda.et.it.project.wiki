@@ -67,6 +67,7 @@
     ]
   },
   "name": "Wareneingang",
+  "erfasst" : false,
   "id": 2
 }
 ```
@@ -117,6 +118,7 @@
           ]
         },
         "name": "Wäscherei",
+        "erfasst" : false,
         "id": 1
       },
       {
@@ -147,6 +149,7 @@
           ]
         },
         "name": "Wareneingang",
+        "erfasst" : false,
         "id": 2
       },
       {
@@ -177,6 +180,7 @@
           ]
         },
         "name": "Lager",
+        "erfasst" : false,
         "id": 3
       },
       {
@@ -207,6 +211,7 @@
           ]
         },
         "name": "Aussonderung",
+        "erfasst" : false,
         "id": 4
       }
     ]
@@ -231,6 +236,14 @@
 + **Response Status**: 200
   - Der Status `400` wird zurückgegeben, wenn die Daten für den neuen Träger nicht vollständig angegeben wurden.
 + **Response Body**: _s. Zielort erstellen_
+
+# Zielorte für Erfassung von Beständen sperren
+
+Dies ist erforderlich, damit Benutzer nach der Erfassung der Bestände nicht weiterhin Bestände anpassen kann. Um hier eine Sicherheit und Nachvollziehbarkeit in der Buchungsschnittstelle zu gewährleisten, können auf nicht erfasste Zielorte keine Buchungen vorgenommen werden. Sollte nach der Erfassung festgestellt werden, dass Bestände nicht die korrekten Werte enthalten, muss über eine Buchung der Bestand angepasst werden. 
+
++ **Resource**: `/wbs/zielort/{zielortId}/lock`
++ **Method**: POST
++ **Response Status**: 200
 
 # Zielorte deaktivieren
 
