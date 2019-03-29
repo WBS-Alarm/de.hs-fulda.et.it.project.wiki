@@ -2,7 +2,7 @@
 - [Setup und Software](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Setup-und-Software)
 - [NGINX Konfiguration](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/NGINX-Konfiguration)
 - [Docker-Quellensammlung](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Docker-Quellensammlung)
-- Resourcen
+- [Resourcen](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resources)
   - [User](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-User)
   - [Authority](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Authrority)
   - [Grant Authority](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Grant-Authority)
