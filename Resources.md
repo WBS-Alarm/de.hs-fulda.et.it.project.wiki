@@ -1,5 +1,26 @@
 Ressourcen werden im [HAL+JSON](https://en.wikipedia.org/wiki/Hypertext_Application_Language) Format von der REST-Schnittstelle übermittelt. Die einzelnen Ressourcen und dessen Aufbau sind in den untergeordneten Wiki-Seiten beschrieben. 
 
+# Fehlerstatus 4xx
+
+Im Fehlerfall wird neben dem Status-Code noch eine Meldung ausgegeben, mit einem  Hinweis was schief gelaufen ist:
+
+```javascript 
+{
+  "message": "<Fehlermeldung/Begründung>"
+}
+```
+Folge Status-Codes enthalten eine entsprechende Meldung: 
+- `400` (_BAD REQUEST_): Die übergebenen Parameter sind nicht kompatibel mit der Spezifikation der Resource.
+- `404` (_NOT FOUND_): Die Resource wurde nicht gefunden, oder kann vom angemeldeten Benutzer nicht gesehen werden.
+- `409` (_CONFLICT_): Die Resource steht in einem Konflikt mit einer anderen bereits existierenden Resource.
+- `423` (_LOCKED_): Die Resource konnte nicht verwendet werden, da diese oder eine abhängige Resource gesperrt ist.
+
+Ansonsten werden folgende Status-Code zurückgegeben:
+- `401` (_UNAUTHORIZED_): Der Benutzer ist nicht authorisiert auf eine Resource zuzugreifen.
+- `403` (_FORBIDDEN_): Der Benutzer ist angemeldet, darf aber auf die Resource nicht zugreifen.
+
+# Links und Berechtigungen
+
 Allgemein gilt: 
 Link-Relationen zu Ressourcen werden nur ausgeliefert, wenn der angemeldete Benutzer diese auch ausführen darf. 
 
