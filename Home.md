@@ -10,7 +10,8 @@ Todo:
   - Achim: Softwarearchitektur / Backend / DB 
 
 # Ressourcen
- 
+
+- [Allgemeine Hinweise zu Resourcen](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resources))
 - [User](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-User) (Anmeldung, Registrierung, Abmeldung)
 - [Authority](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Authrority) (Zu vergebene Rechte)
 - [Grant Authority](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Grant-Authority) (Zuordnung der Rechte zu einzelnen Benutzern)
