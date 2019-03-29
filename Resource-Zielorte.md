@@ -263,7 +263,7 @@
 
 # Zielorte für Erfassung von Beständen sperren
 
-Dies ist erforderlich, damit Benutzer nach der Erfassung der Bestände nicht weiterhin Bestände anpassen kann. Um hier eine Sicherheit und Nachvollziehbarkeit in der Buchungsschnittstelle zu gewährleisten, können auf nicht erfasste Zielorte keine Buchungen vorgenommen werden. Sollte nach der Erfassung festgestellt werden, dass Bestände nicht die korrekten Werte enthalten, muss über eine Buchung der Bestand angepasst werden. 
+Dies ist erforderlich, damit Benutzer nach der Erfassung der Bestände nicht weiterhin Bestände anpassen können. Um hier eine Sicherheit und Nachvollziehbarkeit in der Buchungsschnittstelle zu gewährleisten, können auf nicht erfasste Zielorte keine Buchungen vorgenommen werden. Sollte nach der Erfassung festgestellt werden, dass Bestände nicht die korrekten Werte enthalten (durch eine Inventur, oder unbemerkte Tippfehler), muss über eine Buchung der Bestand angepasst werden. 
 
 + **Resource**: `/wbs/zielort/{zielortId}/lock`
 + **Method**: POST
