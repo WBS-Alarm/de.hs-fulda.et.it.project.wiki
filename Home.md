@@ -1,9 +1,18 @@
-Todo:
-- Setup beschreiben
+Folgende Konfiguration wird aktuell verwendet:
+- Setup und Download.Links
   - PostgreSQL (10.7)
+    - [für Windows](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
+    - [für macOS](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
+    - [für Ubuntu](https://www.postgresql.org/download/linux/ubuntu/)
+    - Welche Datenbank genau verwendet werden soll steht noch nicht fest. Das Backend-Design lässt aber auch andere Datenbank zu. Alternative leichtgewichtige Datenbanken wie MySQL stehen als Option offen.
   - Node
-  - Maven (3.6)
-  - Git
+    - [NodeJS (8.10.0)](https://nodejs.org/en/download/)
+    - npm (3.5.2)
+  - [Maven (3.6)](https://maven.apache.org/download.cgi?Preferred=ftp://mirror.reverse.net/pub/apache/)
+  - Git (2.17.1)
+    - [für Windows](https://git-scm.com/download/win)
+    - [für macOS](https://git-scm.com/download/mac)
+    - [für Ubuntu](https://git-scm.com/download/linux)
   - [NGINX (1.15.9)](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/NGINX-Konfiguration)
 - Zuständigkeiten
   - Tim: Kundenkontakt / Frontend
