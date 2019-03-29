@@ -30,6 +30,12 @@
         "href": "/wbs/zielort/2",
         "templated": false
       }
+    ],
+    "lock": [
+      {
+        "href": "/wbs/zielort/2/lock",
+        "templated": false
+      }
     ]
   },
   "_embedded": {
@@ -115,6 +121,12 @@
               "href": "/wbs/zielort/1",
               "templated": false
             }
+          ],
+          "lock": [
+            {
+              "href": "/wbs/zielort/1/lock",
+              "templated": false
+            }
           ]
         },
         "name": "Wäscherei",
@@ -146,6 +158,12 @@
               "href": "/wbs/zielort/2",
               "templated": false
             }
+          ],
+          "lock": [
+            {
+              "href": "/wbs/zielort/1/lock",
+              "templated": false
+            }
           ]
         },
         "name": "Wareneingang",
@@ -175,6 +193,12 @@
           "delete": [
             {
               "href": "/wbs/zielort/3",
+              "templated": false
+            }
+          ],
+          "lock": [
+            {
+              "href": "/wbs/zielort/1/lock",
               "templated": false
             }
           ]
@@ -211,7 +235,7 @@
           ]
         },
         "name": "Aussonderung",
-        "erfasst" : false,
+        "erfasst" : true, /* Der Link zu Lock ist dann nicht mehr gültig */
         "id": 4
       }
     ]
