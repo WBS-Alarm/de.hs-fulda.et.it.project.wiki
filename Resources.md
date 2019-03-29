@@ -30,6 +30,12 @@ Zum Beispiel wird einem Träger-Manager, der die Resourcen zu einem Träger verw
         "href": "/wbs/zielort/2",
         "templated": false
       }
+    ],
+    "lock": [
+      {
+        "href": "/wbs/zielort/2/lock",
+        "templated": false
+      }
     ]
   },
   "_embedded": {
