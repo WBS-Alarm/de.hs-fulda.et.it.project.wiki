@@ -62,6 +62,7 @@
   },
   "einkaeufer": false,
   "mail": "leser@domain.de",
+  "gravatar" : "d3c90b7bcd52094d6d79624f4131e243",
   "id": 2,
   "username": "Leser"
 }
