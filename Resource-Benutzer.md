@@ -70,11 +70,126 @@
 
 # Benutzer zu einem Träger auflisten
 
-+ **Resource**: `/wbs/traeger/{id}`
++ **Resource**: `/wbs/traeger/{id}/benutzer`
 + **Method**: GET
 + **Response Status**: 200
-+ **Response Body**: s. [Traeger](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Träger)
-Die Benutzer werden als Embedded-Resources aufgelistet. Dabei handelt es sich um die aktiven (nicht gelöschten) Benutzer.
++ **Response Body**: 
+```javascript
+{
+  "_links": {
+    "self": [
+      {
+        "href": "/wbs/traeger/{traegerId}/benutzer",
+        "templated": true
+      }
+    ]
+  },
+  "_embedded": {
+    "elemente": [
+      {
+        "_links": {
+          "update": [
+            {
+              "href": "/wbs/benutzer/2",
+              "templated": false
+            }
+          ],
+          "self": [
+            {
+              "href": "/wbs/benutzer/2",
+              "templated": false
+            }
+          ],
+          "delete": [
+            {
+              "href": "/wbs/benutzer/2",
+              "templated": false
+            }
+          ]
+        },
+        "_embedded": {
+          "authorities": [
+            {
+              "_links": {
+                "grant": [
+                  {
+                    "href": "/wbs/authority/5/grant/{benutzerId}",
+                    "templated": true
+                  }
+                ],
+                "delete": [
+                  {
+                    "href": "/wbs/authority/5/grant/2",
+                    "templated": false
+                  }
+                ]
+              },
+              "code": "READ",
+              "bezeichnung": "Lesender Zugriff",
+              "id": 5
+            }
+          ]
+        },
+        "einkaeufer": false,
+        "mail": "leser@domain.de",
+        "gravatar": "d3c90b7bcd52094d6d79624f4131e243",
+        "id": 2,
+        "username": "Leser"
+      },
+      {
+        "_links": {
+          "update": [
+            {
+              "href": "/wbs/benutzer/1",
+              "templated": false
+            }
+          ],
+          "self": [
+            {
+              "href": "/wbs/benutzer/1",
+              "templated": false
+            }
+          ],
+          "delete": [
+            {
+              "href": "/wbs/benutzer/1",
+              "templated": false
+            }
+          ]
+        },
+        "_embedded": {
+          "authorities": [
+            {
+              "_links": {
+                "grant": [
+                  {
+                    "href": "/wbs/authority/1/grant/{benutzerId}",
+                    "templated": true
+                  }
+                ],
+                "delete": [
+                  {
+                    "href": "/wbs/authority/1/grant/1",
+                    "templated": false
+                  }
+                ]
+              },
+              "code": "ADMIN",
+              "bezeichnung": "Trägeradministration",
+              "id": 1
+            }
+          ]
+        },
+        "einkaeufer": false,
+        "mail": "superuser@domain.de",
+        "gravatar": "ea822810c23c72795457a7c5522fd3fc",
+        "id": 1,
+        "username": "Superuser"
+      }
+    ]
+  }
+}
+```
 
 # Benutzer bearbeiten
 
