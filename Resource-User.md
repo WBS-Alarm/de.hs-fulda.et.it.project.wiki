@@ -62,6 +62,7 @@ Ein User kann nicht an einen anderen Träger verwiesen werden.
 + **Method**: POST
 + **Accept**: `application/json`
 + **Body**: `{"username": "<username>", "password" : "<password>"}`
++ **Resonse-Header**: `Location : /wbs/benutzer/{benutzerId}`
 + **Response Status**: 201
   - Der Status `400` wird zurückgegeben, wenn nicht alle erforderlichen Informationen an den Service gesendet 
 wurden.
