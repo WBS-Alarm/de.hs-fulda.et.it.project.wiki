@@ -74,6 +74,7 @@
   },
   "name": "Wareneingang",
   "erfasst" : false,
+  "generated" : "true",
   "id": 2
 }
 ```
@@ -131,6 +132,7 @@
         },
         "name": "Wäscherei",
         "erfasst" : false,
+        "generated" : "true",
         "id": 1
       },
       {
@@ -168,6 +170,7 @@
         },
         "name": "Wareneingang",
         "erfasst" : false,
+        "generated" : "true",
         "id": 2
       },
       {
@@ -205,6 +208,7 @@
         },
         "name": "Lager",
         "erfasst" : false,
+        "generated" : "true",
         "id": 3
       },
       {
@@ -236,6 +240,7 @@
         },
         "name": "Aussonderung",
         "erfasst" : true, /* Der Link zu Lock ist dann nicht mehr gültig */
+        "generated" : "true",
         "id": 4
       }
     ]
