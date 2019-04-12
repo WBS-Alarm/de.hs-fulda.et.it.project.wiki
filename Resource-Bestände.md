@@ -261,7 +261,8 @@
 + **Body**: `{"anzahl": <anzahl>, "groessseId" : <groesseId>}`
 + **Response Status**: 201
   - Der Status `400` wird zurückgegeben, wenn die Daten für die neue Bestände nicht vollständig angegeben wurden.
-+ **Response Body**: _s. Bestände anzeigen_
++ **Response Body**: _leer_
++ **Resonse-Header**: `Location : /wbs/bestand/{bestandId}`
 
 # Bestände bearbeiten
 
