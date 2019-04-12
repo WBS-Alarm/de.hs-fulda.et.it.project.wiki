@@ -250,7 +250,8 @@
 + **Body**: `{"name": "<zielortname>"}`
 + **Response Status**: 201
   - Der Status `400` wird zurückgegeben, wenn die Daten für den neuen Träger nicht vollständig angegeben wurden.
-+ **Response Body**: _s. Zielort erstellen_
++ **Response Body**: _leer_
++ **Resonse-Header**: `Location : /wbs/zielort/{zielortId}`
 
 # Zielorte bearbeiten
 
