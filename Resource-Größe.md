@@ -221,7 +221,8 @@
 + **Body**: `{"name": "<groessename>"}`
 + **Response Status**: 201
   - Der Status `400` wird zurückgegeben, wenn die Daten für die neue Größe nicht vollständig angegeben wurden.
-+ **Response Body**: _s. Größe erstellen_
++ **Response Body**: _leer_
++ **Resonse-Header**: `Location : /wbs/groesse/{groesseId}`
 
 # Größen bearbeiten
 
