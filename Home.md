@@ -24,7 +24,7 @@ Folgende Konfiguration wird aktuell verwendet:
 - [User](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-User) (Anmeldung, Registrierung, Abmeldung)
 - [Authority](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Authrority) (Zu vergebene Rechte)
 - [Grant Authority](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Grant-Authority) (Zuordnung der Rechte zu einzelnen Benutzern)
-- [Träger](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Träger) (Verwaltung und Löschung einzelner Träger und Erfassen neuer Träger)
+- [Träger](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Träger) (Verwaltung und Löschung einzelner Träger und Erfassung neuer Träger)
 - [Benutzer](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Benutzer) (Benutzer erstellen und registrieren, _es fehlt das Zurücksetzen von Passwörtern, nächste Phase_)
 - [Zielorte](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Zielorte) (Zielorte auflisten, erstellen, ändern, entfernen und für Bestandserfassung sperren)
 - [Kategorie](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Kategorie) (Kategorien auflisten, erstellen, ändern, entfernen)
