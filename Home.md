@@ -6,8 +6,8 @@ Folgende Konfiguration wird aktuell verwendet:
     - [für Ubuntu](https://www.postgresql.org/download/linux/ubuntu/)
     - Welche Datenbank genau verwendet werden soll steht noch nicht fest. Das Backend-Design lässt aber auch andere Datenbank zu. Alternative leichtgewichtige Datenbanken wie MySQL stehen als Option offen.
   - Node
-    - [NodeJS (8.10.0)](https://nodejs.org/en/download/)
-    - npm (3.5.2)
+    - [NodeJS (12.9.1)](https://nodejs.org/en/download/)
+    - npm (6.10.2)
   - [Maven (3.6)](https://maven.apache.org/download.cgi?Preferred=ftp://mirror.reverse.net/pub/apache/)
   - Git (2.17.1)
     - [für Windows](https://git-scm.com/download/win)
