@@ -20,7 +20,7 @@ Folgende Konfiguration wird aktuell verwendet:
 
 # Bauen mit Maven
 
-Um dieses Projekt zu bauen werden Node und NPM in den o.g. Versionen benötigt. Nach Umstellung auf die Commandozeile werden nur noch die ´node_modules´ installiert, anstelle dem Herunterladen von Nodejs.
+Um dieses Projekt zu bauen werden Node und NPM in den o.g. Versionen benötigt. Nach Umstellung auf die Commandozeile werden nur noch die `node_modules` installiert, anstelle dem Herunterladen von Nodejs.
 
     mvn clean package
 
