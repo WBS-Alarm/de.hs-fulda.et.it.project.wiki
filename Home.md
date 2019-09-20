@@ -18,6 +18,12 @@ Folgende Konfiguration wird aktuell verwendet:
   - Tim: Kundenkontakt / Frontend
   - Achim: Softwarearchitektur / Backend / DB 
 
+# Bauen mit Maven
+
+Um dieses Projekt zu bauen werden Node und NPM in den o.g. Versionen benötigt. Nach Umstellung auf die Commandozeile werden nur noch die ´node_modules´ installiert, anstelle dem Herunterladen von Nodejs.
+
+    mvn clean package
+
 # Ressourcen
 
 - [Allgemeine Hinweise zu Resourcen](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resources)
