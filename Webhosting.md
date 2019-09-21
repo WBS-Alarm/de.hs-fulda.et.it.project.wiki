@@ -1,5 +1,5 @@
 # Notizen
-Damit nicht verloren geht hier ein  paar Infos zu recherchen:
+Damit nichts verloren geht, hier ein  paar Infos zu Recherchen:
 - https://www.ip-projects.de/produkte/java-webhosting/ (~10/M)
   - 4GB Arbeitsspeicher
   - MySql (x5)
