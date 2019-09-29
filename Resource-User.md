@@ -13,11 +13,7 @@ Um sich bei der Anwendung anzumelden müssen Benutzername und Passwort übermitt
 
 ## Logout
 
-+ **Resource**: `/wbs/users/logout`
-+ **Method**: GET
-+ **Response Status**: 200
-
-Das Token wird ungültig gemacht und kann nicht mehr verwendet werden für die aktuelle Sitzung.
+Das Token sollte nach erfolgreicher Anmeldung des Benutzers in ein Cookie gespeichert werden. Dieses muss für den Logout einfach gelöscht werden. Weitere Anfragen ohne das Token werden nicht akzeptiert und die angeforderten Requests senden `401` zurück.
 
 # Eigenen User aufrufen
 
