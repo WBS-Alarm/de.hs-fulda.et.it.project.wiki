@@ -1,7 +1,7 @@
 Folgende Konfiguration wird aktuell verwendet:
 - Setup und Download.Links
   - MySql
-    - [Ubuntu Installation}(https://www.digitalocean.com/community/tutorials/so-installieren-sie-mysql-auf-ubuntu-18-04-de)
+    - [Ubuntu Installation](https://www.digitalocean.com/community/tutorials/so-installieren-sie-mysql-auf-ubuntu-18-04-de)
   - [Tomcat (9.0.26)](https://tomcat.apache.org/download-90.cgi)
   - Node
     - [NodeJS (12.9.1)](https://nodejs.org/en/download/)
