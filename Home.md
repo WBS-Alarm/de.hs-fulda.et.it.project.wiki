@@ -1,10 +1,6 @@
 Folgende Konfiguration wird aktuell verwendet:
 - Setup und Download.Links
-  - PostgreSQL (10.7)
-    - [für Windows](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
-    - [für macOS](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
-    - [für Ubuntu](https://www.postgresql.org/download/linux/ubuntu/)
-    - Welche Datenbank genau verwendet werden soll steht noch nicht fest. Das Backend-Design lässt aber auch andere Datenbank zu. Alternative leichtgewichtige Datenbanken wie MySQL stehen als Option offen.
+  - [Tomcat (9.0.26)](https://tomcat.apache.org/download-90.cgi)
   - Node
     - [NodeJS (12.9.1)](https://nodejs.org/en/download/)
     - npm (6.10.2)
@@ -17,6 +13,15 @@ Folgende Konfiguration wird aktuell verwendet:
 - Zuständigkeiten
   - Tim: Kundenkontakt / Frontend
   - Achim: Softwarearchitektur / Backend / DB 
+
+Folgendes Setup ist für die aktuelle Setup nicht mehr notwendig. Diese werden zur Dokumentation hier weiter aufgelistet:
+
+  - PostgreSQL (10.7)
+    - [für Windows](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
+    - [für macOS](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
+    - [für Ubuntu](https://www.postgresql.org/download/linux/ubuntu/)
+    - Welche Datenbank genau verwendet werden soll steht noch nicht fest. Das Backend-Design lässt aber auch andere Datenbank zu. Alternative leichtgewichtige Datenbanken wie MySQL stehen als Option offen.
+
 
 # Bauen mit Maven
 
