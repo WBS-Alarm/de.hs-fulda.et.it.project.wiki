@@ -14,3 +14,4 @@
   - [Größe](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Größe)
   - [Bestände](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Bestände)
   - [Transaktionen](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Transaktionen)
+    - [Einkauf von Waren](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Einkauf)
