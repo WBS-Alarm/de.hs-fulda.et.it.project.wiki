@@ -43,3 +43,4 @@ Um dieses Projekt zu bauen werden Node und NPM in den o.g. Versionen benötigt. 
 - [Kategorie](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Kategorie) (Kategorien auflisten, erstellen, ändern, entfernen)
 - [Größe](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Größe) (Größen zu Kategorien auflisten, erstellen, ändern, entfernen)
 - [Bestände](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Bestände) (Bestände für Zielorte auflisten und erfassen, ändern und entfernen)
+- [Transaktionen](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Transaktionen) (Transaktionen auflisten, buchen)
