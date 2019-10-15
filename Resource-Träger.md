@@ -65,6 +65,8 @@ Die URLs werden im folgenden relativ zum Context-Pfad gesetzt.
 
 Zusätzlich werden bei der Anlage eines Träger vier Zielorte für den Kleidungstransfer angelegt: _Wäscherei_, _Wareneingang_, _Lager_ und _Aussonderung_ (für weitere Zielorte s. [Zielorte](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Zielorte)).
 
+_Wareneingang_ und _Lager_ spielen für die Buchung eine gesonderte Rolle. Wenn Kleidung eingekauft wird, sind diese beiden Zielorte für die Buchung neuer Kleidung zuständig. Dabei werden keine negativen Bestände auf den _Wareneingang_ gebucht. Dieser gilt nur als Vermerk, dass Kleidung eingekauft wurde (weitere Details zum Einkauf s. [Einkauf](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Einkauf)).
+
 # Einen Träger anzeigen
 
 + **Resource**: `/wbs/traeger/{id}`
