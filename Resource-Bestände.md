@@ -9,8 +9,8 @@
   "_links": {
     "add": [
       {
-        "href": "/wbs/zielort/{zielortId}/bestand",
-        "templated": true
+        "href": "/wbs/zielort/2/bestand",
+        "templated": false
       }
     ],
     "update": [
@@ -38,8 +38,8 @@
         "_links": {
           "add": [
             {
-              "href": "/wbs/kategorie/{kategorieId}/groessen",
-              "templated": true
+              "href": "/wbs/kategorie/1/groessen",
+              "templated": false
             }
           ],
           "update": [
@@ -70,8 +70,8 @@
         "_links": {
           "add": [
             {
-              "href": "/wbs/traeger/{traegerId}/kategorien",
-              "templated": true
+              "href": "/wbs/traeger/1/kategorien",
+              "templated": false
             }
           ],
           "update": [
@@ -102,8 +102,8 @@
         "_links": {
           "add": [
             {
-              "href": "/wbs/traeger/{traegerId}/zielorte",
-              "templated": true
+              "href": "/wbs/traeger/1/zielorte",
+              "templated": false
             }
           ],
           "update": [
@@ -146,8 +146,8 @@
   "_links": {
     "self": [
       {
-        "href": "/wbs/zielort/{zielortId}/bestand",
-        "templated": true
+        "href": "/wbs/zielort/2/bestand",
+        "templated": false
       }
     ]
   },
@@ -157,8 +157,8 @@
         "_links": {
           "add": [
             {
-              "href": "/wbs/zielort/{zielortId}/bestand",
-              "templated": true
+              "href": "/wbs/zielort/2/bestand",
+              "templated": false
             }
           ],
           "update": [
@@ -186,8 +186,8 @@
               "_links": {
                 "add": [
                   {
-                    "href": "/wbs/kategorie/{kategorieId}/groessen",
-                    "templated": true
+                    "href": "/wbs/kategorie/2/groessen",
+                    "templated": false
                   }
                 ],
                 "update": [
@@ -218,8 +218,8 @@
               "_links": {
                 "add": [
                   {
-                    "href": "/wbs/traeger/{traegerId}/kategorien",
-                    "templated": true
+                    "href": "/wbs/traeger/1/kategorien",
+                    "templated": false
                   }
                 ],
                 "update": [
