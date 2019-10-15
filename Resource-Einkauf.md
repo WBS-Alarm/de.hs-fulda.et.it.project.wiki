@@ -22,7 +22,7 @@
     - wenn ein Zielort nicht als "Erfassung abgeschlossen" gilt
     - wenn keine Position angegeben wurde
     - wenn eine Größe in mehr als einer Position auftaucht.
-  - Der Status `400` wird zurückgegeben, wenn der Träger keinen Wareneingang oder kein Lager besitzt. In diesen Fall muss durch den Systemadministrator eingeschritten werden.
+  - Der Status `500` wird zurückgegeben, wenn der Träger keinen Wareneingang oder kein Lager besitzt. In diesen Fall muss durch den Systemadministrator eingeschritten werden.
 + **Response Body**: _leer_
 + **Resonse-Header**: `Location : /wbs/transaktion/{transaktionId}`
 
