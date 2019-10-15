@@ -2,6 +2,7 @@
 - [Setup und Software](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Setup-und-Software)
 - [NGINX Konfiguration](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/NGINX-Konfiguration)
 - [Docker-Quellensammlung](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Docker-Quellensammlung)
+- [Webhosting](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Webhosting)
 - [Resourcen](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resources)
   - [User](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-User)
   - [Authority](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Authrority)
@@ -12,3 +13,4 @@
   - [Kategorie](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Kategorie)
   - [Größe](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Größe)
   - [Bestände](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Bestände)
+  - [Transaktionen](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Transaktionen)
