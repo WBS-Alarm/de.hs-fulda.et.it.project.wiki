@@ -61,7 +61,11 @@ Das Token sollte nach erfolgreicher Anmeldung des Benutzers in ein Cookie gespei
   "username": <Benutzername, String>
 }
 ```
-Über die `authorities` kann geprüft werden, welche Elemente im Frontend erlaubt sind und welche nicht.
+Über die `authorities` kann geprüft werden, welche Elemente im Frontend erlaubt sind und welche nicht. Folgende Authorities sind vergügbar:
+- `ADMIN`: Darf neue Träger anlegen.
+- `TRAEGER_MANAGER`: Darf seinen Träger verwalten (Resourcen zum Träger anlegen, ändern, löschen).
+- `ACCOUNTANT`: Darf Buchungen durchführen.
+- `READ_ALL`: Darf Daten lesen, aber nicht ändern.
 
 # User erstellen
 
