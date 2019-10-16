@@ -1,6 +1,12 @@
 Ressourcen werden im [HAL+JSON](https://en.wikipedia.org/wiki/Hypertext_Application_Language) Format von der REST-Schnittstelle übermittelt. Die einzelnen Ressourcen und dessen Aufbau sind in den untergeordneten Wiki-Seiten beschrieben. 
 
-# Fehlerstatus 4xx
+# HTTP-Status 2xx
+
+Bei Anfangen oder Erstellen von Ressourcen werden die folgenden Status-Codes zurückgegeben:
+- `200`: Die Ressource wurde erfolgreich geladen oder geändert.
+- `201`: Die Ressource wurde erfolgreich erstellt. Die URL, unter der diese aufgerufen werden kann, befindet sich im Response-Header `Location`.
+
+# HTTP-Status 4xx
 
 Im Fehlerfall wird neben dem Status-Code noch eine Meldung ausgegeben, mit einem  Hinweis was schief gelaufen ist:
 
