@@ -27,11 +27,26 @@ Das Token sollte nach erfolgreicher Anmeldung des Benutzers in ein Cookie gespei
   "_links": {
     "self": [
       {
-        "href": "/wbs/users/<username>",
+        "href": "/wbs/benutzer/1",
         "templated": false
       }
     ]
   },
+  "_embedded": {
+    "traeger": [
+      {
+        "_links": {
+          /* Links für Aktionen auf den Träger, s. Träger-Resource*/
+        },
+        "name": <Name, String>,
+        "id": <ID, number>
+      }
+    ]
+  },
+  "einkaeufer": <true|false>,
+  "mail": <E-Mail, String>,
+  "gravatar": <Gravatar-ID, Stirng>,
+  "id": <ID, number>,
   "authorities": [
     {
       "authority": "TRAEGER_MANAGER"
@@ -43,7 +58,7 @@ Das Token sollte nach erfolgreicher Anmeldung des Benutzers in ein Cookie gespei
       "authority": "READ_ALL"
     }
   ],
-  "username": "<username>"
+  "username": <Benutzername, String>
 }
 ```
 Über die `authorities` kann geprüft werden, welche Elemente im Frontend erlaubt sind und welche nicht.
