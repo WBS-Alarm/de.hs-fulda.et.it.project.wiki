@@ -1,5 +1,7 @@
 # Alle Authorities anzeigen
 
+Hier werden alle Berechtigungen die einem Benutzer zugewiesen werden können wie folgt aufgelistet:
+
 + **Resource**: `/wbs/authorities`
 + **Method**: GET
 + **Response Status**: 200
