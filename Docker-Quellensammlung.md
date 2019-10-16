@@ -1,3 +1,5 @@
+Wir haben uns für den Anfang gegen Docker entschieden und einen leichtgewichtigen Application Server genommen. Falls wir später auf Docker umsteigen sollten behalten wir die folgende Quellensammlung.
+
 # Quellensammlung Docker
 * https://training.play-with-docker.com/
 * https://www.dev-insider.de/was-ist-docker-a-733683/ 
