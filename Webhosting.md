@@ -1,11 +1,17 @@
-# Notizen
-Damit nichts verloren geht, hier ein  paar Infos zu Recherchen:
+# Eingesetzter Webhoster:
+
+Wir haben uns für IP-Projects entscheiden, da hier das Kosten-Leistungsverhältnis am ehesten zugetroffen hat. Kriterien zur Auswahl waren: Arbeitsspeicher, Speicherplatz, MySQL Datenbank, Tomcat-Server, Sicherung und Backup Vorhaltezeit und Kosten. Für die weitere Entwicklung muss auch ein SMTP Mail Server zur Verfügung stehen, damit E-Mails zum zurücksetzen der Passwörter versendet werden können, oder auch Infomails an Benutzer über anstehenden Warenengpass.
+
 - https://www.ip-projects.de/produkte/java-webhosting/ (~10/M)
   - 4GB Arbeitsspeicher
   - MySql (x5)
   - 5 GB Speicherplatz
   - .de - Domain
-  - tägl. Sicherung
+  - tägl. Sicherung (Vorhaltezeit 14 Tage)
+  - 100 E-Mail-Adresse (4 davon sind durch Systemadressen besetzt)
+
+# Andere Anbieter die zur Auswahl standen
+
 - https://www.inetsolutions.de/WebHosting/Hosting/Tomcat-Java (ab ~8/M)
   - 512 MB Arbeitsspeicher
   - MySql (x1)
