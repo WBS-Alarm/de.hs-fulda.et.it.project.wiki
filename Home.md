@@ -23,8 +23,6 @@ Folgendes Setup ist für die aktuelle Setup nicht mehr notwendig. Diese werden z
     - [für Windows](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
     - [für macOS](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
     - [für Ubuntu](https://www.postgresql.org/download/linux/ubuntu/)
-    - Welche Datenbank genau verwendet werden soll steht noch nicht fest. Das Backend-Design lässt aber auch andere Datenbank zu. Alternative leichtgewichtige Datenbanken wie MySQL stehen als Option offen.
-
 
 # Bauen mit Maven
 
