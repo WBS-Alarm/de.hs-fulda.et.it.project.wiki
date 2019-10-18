@@ -206,7 +206,7 @@
 
 # Transaktionen von Träger anzeigen
 
-+ **Resource**: `/wbs/traeger/{treagerId}/transaktion`
++ **Resource**: `/wbs/traeger/{traegerId}/transaktion`
 + **Method**: GET
 + **Response Status**: 200
 + **Response Body**:
