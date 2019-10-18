@@ -276,6 +276,6 @@
 
 # Beständen löschen
 
-+ **Resource**: `/wbs/groesse/{groesseId}`
++ **Resource**: `/wbs/bestand/{bestandId}`
 + **Method**: DELETE
 + **Response Status**: 200
