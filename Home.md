@@ -44,3 +44,4 @@ Um dieses Projekt zu bauen werden Node und NPM in den o.g. Versionen benötigt. 
 - [Bestände](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Bestände) (Bestände für Zielorte auflisten und erfassen, ändern und entfernen)
 - [Transaktionen](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Transaktionen) (Transaktionen auflisten, buchen)
   - [Einkauf von Waren](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Einkauf) (Hilfsressource für die Aufnahme von Waren ins Lager)
+- [Passwort zurücksetzen](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Passwort-zurücksetzen) ("Passwort vergessen" Ressource und "Neues Passwort setzen" Ressource)
