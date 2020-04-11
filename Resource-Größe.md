@@ -67,7 +67,8 @@
     ]
   },
   "name": "XXL",
-  "id": 2
+  "id": 2,
+  "bestandsgrenze" : 0
 }
 ```
 
@@ -117,7 +118,8 @@
           ]
         },
         "name": "XXL",
-        "id": 1
+        "id": 1,
+        "bestandsgrenze" : 0
       },
       {
         "_links": {
@@ -147,7 +149,8 @@
           ]
         },
         "name": "XL",
-        "id": 2
+        "id": 2,
+        "bestandsgrenze" : 0
       },
       {
         "_links": {
@@ -177,7 +180,8 @@
           ]
         },
         "name": "L",
-        "id": 3
+        "id": 3,
+        "bestandsgrenze" : 0
       },
       {
         "_links": {
@@ -207,7 +211,8 @@
           ]
         },
         "name": "S",
-        "id": 4
+        "id": 4,
+        "bestandsgrenze" : 0
       }
     ]
   }
@@ -218,7 +223,7 @@
 
 + **Resource**: `/wbs/kategorie/{kategorieId}/groessen`
 + **Method**: POST
-+ **Body**: `{"name": "<groessename>"}`
++ **Body**: `{"name" : "<groessename>", "bestandsgrenze" : <bestandsgrenze>}`
 + **Response Status**: 201
   - Der Status `400` wird zurückgegeben, wenn die Daten für die neue Größe nicht vollständig angegeben wurden.
 + **Response Body**: _leer_
