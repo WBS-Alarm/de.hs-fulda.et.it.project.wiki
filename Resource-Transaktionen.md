@@ -208,6 +208,9 @@
 
 + **Resource**: `/wbs/traeger/{traegerId}/transaktion`
 + **Method**: GET
++ **Query-Parameter**: 
+  - `page`, Default: 0 
+  - `size`, Default: 20
 + **Response Status**: 200
 + **Response Body**:
 ```javascript
@@ -215,7 +218,31 @@
   "_links": {
     "self": [
       {
-        "href": "/wbs/traeger/2/transaktion",
+        "href": "/wbs/traeger/2/transaktion?page=2&size=5",
+        "templated": false
+      }
+    ],
+    "first": [
+      {
+        "href": "/wbs/traeger/2/transaktion?page=0&size=5",
+        "templated": false
+      }
+    ],
+    "prev": [
+      {
+        "href": "/wbs/traeger/2/transaktion?page=1&size=5",
+        "templated": false
+      }
+    ],
+    "next": [
+      {
+        "href": "/wbs/traeger/2/transaktion?page=3&size=5",
+        "templated": false
+      }
+    ],
+    "last": [
+      {
+        "href": "/wbs/traeger/2/transaktion?page=9&size=5",
         "templated": false
       }
     ]
@@ -420,7 +447,11 @@
         "id": 1
       }, { ... }
     ]
-  }
+  },
+  "size": 5, 
+  "totalPages": 10,
+  "page": 2,
+  "totalElements": 49
 }
 ```
 
