@@ -16,3 +16,5 @@
   - [Transaktionen](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Transaktionen)
     - [Einkauf von Waren](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Resource-Einkauf)
   - [Passwort zurücksetzen](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Passwort-zurücksetzen)
+- Reports
+  - [Aktueller Bestand](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Aktueller-Bestand)
