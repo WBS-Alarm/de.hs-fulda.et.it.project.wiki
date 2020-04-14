@@ -1,4 +1,4 @@
-# Report - Aktuelle Bestände anzeigen.
+# Report - Aktuelle Bestände anzeigen
 
 + **Resource**: `/wbs/report/{traegerId}/bestand`
 + **Method**: GET
