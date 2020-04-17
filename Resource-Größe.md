@@ -233,7 +233,7 @@
 
 + **Resource**: `/wbs/groesse/{groesseId}`
 + **Method**: PUT
-+ **Body**: `{"name": "<groessename>"}`
++ **Body**: `{"name": "<groessename>", "bestandsgrenze" : <bestandsgrenze>}`
 + **Response Status**: 200
   - Der Status `400` wird zurückgegeben, wenn die Daten für die neue Größe nicht vollständig angegeben wurden.
 + **Response Body**: _s. Größe erstellen_
