@@ -1,4 +1,4 @@
-# Report - Aktuelle Bestände über Träger anzeigen
+# Report - Aktuelle Bestände über Kategorien eines Trägers anzeigen
 
 + **Resource**: `/wbs/report/{traegerId}/kategorie`
 + **Method**: GET
