@@ -48,3 +48,5 @@ Um dieses Projekt zu bauen werden Node und NPM in den o.g. Versionen benötigt. 
 
 # Reports
 - [Aktueller Bestand](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Aktueller-Bestand)
+- [Aktueller Bestand über Träger](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Aktueller-Bestand-über-Träger) Listet summierte Bestände eines Trägers auf. Dabei werden Größen außen vor gelassen.
+- [Aktueller Bestand über Zielorte](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Aktueller-Bestand-über-Zielorte) Listet summierte Bestände eines Trägers gegliedert in die Ortsteile auf. Dabei werden Größen außen vor gelassen.
