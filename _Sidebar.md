@@ -18,5 +18,5 @@
   - [Passwort zurücksetzen](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Passwort-zurücksetzen)
 - Reports
   - [Aktueller Bestand](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Aktueller-Bestand)
-  - [Aktueller Bestand über Träger](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Aktueller-Bestand-über-Träger) 
+  - [Aktueller Bestand über Kategorien](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Aktueller-Bestand-über-Kategorien) 
   - [Aktueller Bestand über Zielorte](https://github.com/argh87/de.hs-fulda.et.it.project/wiki/Aktueller-Bestand-über-Zielorte)
